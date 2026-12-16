@@ -3,7 +3,7 @@
 
 > CCF-Conf Deadline filtering for security
 >
-> Update: 2026-12-16 02:57:29 (UTC+8)
+> Update: 2026-12-16 19:23:16 (UTC+8)
 >
 > From: https://ccf.tjunsl.com/
 
@@ -44,7 +44,7 @@ function share() {
 | [SIGIR2027](https://sigir2027.org/) | 数据库/数据挖掘/内容检索 | A | 2027-01-22 19:59:59 (37 days) | 
 | [ICML2027](https://icml.cc/Conferences/2027) | 人工智能 | A | 2027-01-23 19:59:59 (38 days) | 
 | [USENIX Security2027](https://www.usenix.org/conference/usenixsecurity27) | **网络与信息安全** | A | 2027-01-27 19:59:59 (42 days) | 
-| [ACM SIGGRAPH2027](https://s2027.siggraph.org/) | 计算机图形学与多媒体 | A | 2027-01-29 06:00:00 (44 days) | 
+| [ACM SIGGRAPH2027](https://s2027.siggraph.org/) | 计算机图形学与多媒体 | A | 2027-01-29 06:00:00 (43 days) | 
 | [CSFW2027](https://www.ieee-security.org/TC/CSF2027/) | **网络与信息安全** | B | 2027-01-29 19:59:59 (44 days) | 
 | [SIGCOMM2027](https://conferences.sigcomm.org/sigcomm/2027/) | 计算机网络 | A | 2027-02-03 19:59:59 (49 days) | 
 | [SAIS2027](https://www.usenix.org/conference/sais27) | **网络与信息安全** | N | 2027-02-05 19:59:59 (51 days) | 
